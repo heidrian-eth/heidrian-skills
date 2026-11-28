@@ -20,7 +20,7 @@
   <img src="assets/works/santelia.jpg" height="96" alt="La Città Nuova. Particolare (apartment building with external lifts, gallery and covered passage on three street levels)">
 </p>
 
-**Eighty-five artists, seventeen movements, one design system that looks like none of them.** Plus fifteen composers, filmmakers and title designers for anything that moves.
+**Eighty-five artists, seventeen movements, one design system that looks like none of them.** Plus twenty composers, filmmakers and title designers for anything that moves.
 
 Ask a model for a UI and you get the statistical median: rounded cards on soft shadows, a centered hero, Inter at three weights, one brand blue. This skill replaces that default with a studio method. It reads your product's real design problems, pulls the artworks that already solved them, and distils those solutions into a locked brand book and UI kit. Every screen is then built from that kit, and only from it.
 
@@ -54,7 +54,7 @@ When nobody knows the direction yet, the skill draws **ten random triads** of ar
 
 ### Dynamic content: time-based companions
 
-Asked for a video, an animation or a presentation, the skill makes the still design first, then pairs it with one composer or filmmaker chosen by fit (two at most, from different territories: the long form, the single event, or the join between pieces). The companion owns timing only, and the work starts from a written score and storyboard. Every frame must hold when frozen, work without sound, and survive reduced motion.
+Asked for a video, an animation or a presentation, the skill makes the still design first, then pairs it with one composer or filmmaker chosen by fit (two at most, from different territories: the long form, the single event, the join between pieces, or the held view and the spoken line). The companion owns timing only, and the work starts from a written score and storyboard. Every frame must hold when frozen, work without sound, and survive reduced motion.
 
 ## Use it
 
@@ -297,7 +297,7 @@ Each image is one work the study examines. Each name links to the full study: ke
 | <img src="assets/works/depero.jpg" width="150" alt="Padiglione del Libro / Architettura tipografica, page from Depero Futurista (the bolted book)"> | **[Fortunato Depero](references/17-futurism/depero.md)**<br><sub>*Padiglione del Libro / Architettura tipografica, page from Depero Futurista (the bolted book)*, 1927</sub> | Pack one idea into one compact, plain-edged block held clear in an undivided ground; let the parts touch and fit every display line to one measure by letter width; rank loudness in steps of two from a single head; make the names of the parts the block's edges; keep sentences level; swap an element's colour where it crosses a boundary; change the ground, never the ink, for a new section. |
 | <img src="assets/works/santelia.jpg" width="150" alt="La Città Nuova. Particolare (apartment building with external lifts, gallery and covered passage on three street levels)"> | **[Antonio Sant'Elia](references/17-futurism/santelia.md)**<br><sub>*La Città Nuova. Particolare (apartment building with external lifts, gallery and covered passage on three street levels)*, 1914</sub> | List the levels and the ways between them; stand the route in front of the content as one thin dark spine with one connector per level; put the present level on a single flat line and step the others back from one edge at a fixed ratio; leave the masses blank, spend tone only on what moves or opens, and keep a third of the view empty. |
 
-## Time-based companions: 3 schools, 15 artists
+## Time-based companions: 4 schools, 20 artists
 
 For anything that unfolds in time: a video, an animation, a presentation, kinetic type, a data story. Composers and filmmakers are kept apart from the movements: they are never shuffled into the triads and never own layout, colour or type. One is chosen by fit and paired with a design made from the movements, where it rules timing only. Summaries: [`references/time/library.md`](references/time/library.md).
 
@@ -335,6 +335,17 @@ For anything that unfolds in time: a video, an animation, a presentation, kineti
 | <img src="assets/works/cooper.jpg" width="150" alt="Se7en (main title sequence, title card frame)"> | **[Kyle Cooper](references/time/titles-montage/cooper.md)**<br><sub>*Se7en (main title sequence, title card frame)*, 1995</sub> | Count each short line's characters and set its hold from the count. Keep the line small and still at one seat while the layer beneath changes around one kept shape. Give every line the same entry, exit and slot. Show the key term in its source before setting it. Open on one unchanging state, let change step up from it, and show one numbered still per line without motion. |
 | <img src="assets/works/eisenstein.jpg" width="150" alt="Battleship Potemkin, the third of the three stone lions (the risen pose), film 54:49; the three poses are cut at one seat and scale so only the state changes"> | **[Sergei Eisenstein](references/time/titles-montage/eisenstein.md)**<br><sub>*Battleship Potemkin, the third of the three stone lions (the risen pose), film 54:49; the three poses are cut at one seat and scale so only the state changes*, 1925</sub> | Find two unlike pieces that make a point only together. Alternate them at fixed seats until known, then shorten toward one event. Show that event three or four times from different sides. Pay for the burst with a hold several times its length. Cut words in as pieces of their own, sized by weight, held by length. Carry one thing across every join. |
 | <img src="assets/works/vertov.jpg" width="150" alt="Man with a Movie Camera (Elizaveta Svilova at the editing table, film 23:08)"> | **[Dziga Vertov](references/time/titles-montage/vertov.md)**<br><sub>*Man with a Movie Camera (Elizaveta Svilova at the editing table, film 23:08)*, 1929</sub> | Plan the run as a few level tempos and step between them, never ramp. Open on words alone. Weigh every word and let weight, not length, set its hold and size. Cross-cut three strands and tighten by dropping a member. Stop the motion once and lay out the stock as stills. Set one long piece in a short slow block inside the fast stretch. |
+### Tableau Cinema
+
+*Hold the view and let one thing at a time enter, change or leave; return to known views; part sections with empty ones; let the key line stand alone after a pause.*
+
+| Work | Artist | Process |
+|:---:|---|---|
+| <img src="assets/works/anderson.jpg" width="150" alt="The Grand Budapest Hotel (Interview with Zero clip): Mr. Mosher appears in the oval window after a whip-tilt up the facade, held before he answers"> | **[Wes Anderson](references/time/tableau-cinema/anderson.md)**<br><sub>*The Grand Budapest Hotel (Interview with Zero clip): Mr. Mosher appears in the oval window after a whip-tilt up the facade, held before he answers*, 2014</sub> | Give each recurring thing one seat and hold the view still while one thing at a time enters, changes or leaves. Change view by a cut that keeps the seat, or by one level or upright move at walking pace that lands on a hold. Leave the view empty before an arrival. Put each change inside the spoken pause, and let one short line stand alone. |
+| <img src="assets/works/ozu.jpg" width="150" alt="Tokyo Story (Tōkyō monogatari): the corridor held empty after Kyoko has left the frame"> | **[Yasujirō Ozu](references/time/tableau-cinema/ozu.md)**<br><sub>*Tokyo Story (Tōkyō monogatari): the corridor held empty after Kyoko has left the frame*, 1953</sub> | Tell a section through a small stock of still views held near one unit length and joined by cuts. Return to a known view with only its occupant changed, and stay briefly after something leaves. Part sections with three to five voiceless empty views of content length. Slow the dialogue, keep silent while anything moves, and end on one short line alone, then a view already seen. |
+| <img src="assets/works/tati.jpg" width="150" alt="Playtime (the glass apartments at night, two flats in one fixed frame)"> | **[Jacques Tati](references/time/tableau-cinema/tati.md)**<br><sub>*Playtime (the glass apartments at night, two flats in one fixed frame)*, 1967</sub> | Hold one wide view still around one unchanging anchor and run several small actions in it at once, sizing the hold from their number. Start one at a time through a fixed opening and mark each with a single short cue on a quiet floor. Leave the view empty after an exit, announce the next view before a plain cut, and speak little, each needed line alone after a pause. |
+| <img src="assets/works/akerman.jpg" width="150" alt="Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles (veal cutlets scene, the empty kitchen held mid-shot)"> | **[Chantal Akerman](references/time/tableau-cinema/akerman.md)**<br><sub>*Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles (veal cutlets scene, the empty kitchen held mid-shot)*, 1975</sub> | Give one action one unmoving view for its whole real length and let its own steps set the beat. Show the view empty before the actor enters, while it is away and after it has finished. Change content inside the view, not by cutting. Move rarely, slowly, one way. Mass speech into dense, even blocks on a separate clock, the address set alone. |
+| <img src="assets/works/parajanov.jpg" width="150" alt="The Color of Pomegranates (Sayat Nova), Parajanov&#x27;s cut, 2014 restoration"> | **[Sergei Parajanov](references/time/tableau-cinema/parajanov.md)**<br><sub>*The Color of Pomegranates (Sayat Nova), Parajanov's cut, 2014 restoration*, 1969</sub> | Give each item one locked view and put words on cards of their own, with no voice under them. Return one home view between the others at a fixed, shorter hold, and run like items at one equal hold. Change a held view by one slow event or by swapping one seat's occupant on a cut. Switch sound only on a cut. Speak in single lines with long gaps. |
 
 ## What's inside
 
@@ -346,7 +357,7 @@ art-movements-ux/
 │   ├── library.md             85 artist processes (opened in Stages 2–3 only)
 │   ├── principles.md          UI problems → processes, calibration ranges, tensions
 │   ├── 01-bauhaus/ … 17-futurism/   one full study per artist
-│   ├── time/                  time-based companions: own library.md, process-music/, visual-music/, titles-montage/
+│   ├── time/                  time-based companions: own library.md, process-music/, visual-music/, titles-montage/, tableau-cinema/
 │   ├── WORKED-EXAMPLE-rail.md
 │   ├── EXPLORATION-EXAMPLE.md
 │   ├── worked-example/        kit.css, brand-book.html, home.html, send.html
@@ -367,7 +378,7 @@ Entries were written from museum, foundation and scholarly sources, then checked
 Thumbnails illustrate the commentary on each artist's method. Copyrighted works are shown small, credited to their rights holders.
 
 <details>
-<summary>All 100 works, sources and licenses</summary>
+<summary>All 105 works, sources and licenses</summary>
 
 | Artist | Work | License | Source |
 |---|---|---|---|
@@ -471,5 +482,10 @@ Thumbnails illustrate the commentary on each artist's method. Copyrighted works 
 | Kyle Cooper | [Se7en (main title sequence, title card frame), 1995](https://www.youtube.com/watch?v=FD7w2l88dl8) | © New Line Cinema, small thumbnail for commentary | YouTube upload (Andrew P. Alderete); title design Kyle Cooper / R/Greenberg Associates |
 | Sergei Eisenstein | [Battleship Potemkin, the third of the three stone lions (the risen pose), film 54:49; the three poses are cut at one seat and scale so only the state changes, 1925](https://www.youtube.com/watch?v=a_bkBbrdyyw) | Public domain | Mosfilm (official YouTube channel) |
 | Dziga Vertov | [Man with a Movie Camera (Elizaveta Svilova at the editing table, film 23:08), 1929](https://www.youtube.com/watch?v=64jLxgCWukY) | Public domain | YouTube upload of the 1929 VUFKU film (Harry Steiman channel) |
+| Wes Anderson | [The Grand Budapest Hotel (Interview with Zero clip): Mr. Mosher appears in the oval window after a whip-tilt up the facade, held before he answers, 2014](https://www.youtube.com/watch?v=fmH0tKU0B4g) | © Twentieth Century Fox / Searchlight Pictures, small thumbnail for commentary | YouTube, SearchlightPictures channel |
+| Yasujirō Ozu | [Tokyo Story (Tōkyō monogatari): the corridor held empty after Kyoko has left the frame, 1953](https://www.youtube.com/watch?v=1RV-bnqQdPw) | © Shochiku, small thumbnail for commentary | YouTube (4K Vintage Movie Archive upload) |
+| Jacques Tati | [Playtime (the glass apartments at night, two flats in one fixed frame), 1967](https://www.youtube.com/watch?v=PSpmJtc4Tbs) | © Les Films de Mon Oncle / Specta Films C.E.P.E.C., small thumbnail for commentary | YouTube (Vieux Film En Français upload) |
+| Chantal Akerman | [Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles (veal cutlets scene, the empty kitchen held mid-shot), 1975](https://www.youtube.com/watch?v=Ih3nBxjkBH8) | © Paradise Films / Unité Trois, distributed by The Criterion Collection, small thumbnail for commentary | Criterion Collection (YouTube) |
+| Sergei Parajanov | [The Color of Pomegranates (Sayat Nova), Parajanov's cut, 2014 restoration, 1969](https://en.wikipedia.org/wiki/The_Color_of_Pomegranates) | © Armenfilm / Hayfilm (restoration: Cineteca di Bologna, The Film Foundation), small thumbnail for commentary | Frame from the 2014 restoration (Cineteca di Bologna, The Film Foundation); film page: Wikipedia |
 
 </details>

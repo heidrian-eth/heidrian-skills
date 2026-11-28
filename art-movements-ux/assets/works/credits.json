@@ -998,5 +998,55 @@
   "link": "https://www.youtube.com/watch?v=64jLxgCWukY",
   "license": "Public domain",
   "credit": "YouTube upload of the 1929 VUFKU film (Harry Steiman channel)"
+ },
+ {
+  "stem": "anderson",
+  "artist": "Wes Anderson",
+  "work": "The Grand Budapest Hotel (Interview with Zero clip): Mr. Mosher appears in the oval window after a whip-tilt up the facade, held before he answers",
+  "year": "2014",
+  "image": "assets/works/anderson.jpg",
+  "link": "https://www.youtube.com/watch?v=fmH0tKU0B4g",
+  "license": "© Twentieth Century Fox / Searchlight Pictures, small thumbnail for commentary",
+  "credit": "YouTube, SearchlightPictures channel"
+ },
+ {
+  "stem": "ozu",
+  "artist": "Yasujirō Ozu",
+  "work": "Tokyo Story (Tōkyō monogatari): the corridor held empty after Kyoko has left the frame",
+  "year": "1953",
+  "image": "assets/works/ozu.jpg",
+  "link": "https://www.youtube.com/watch?v=1RV-bnqQdPw",
+  "license": "© Shochiku, small thumbnail for commentary",
+  "credit": "YouTube (4K Vintage Movie Archive upload)"
+ },
+ {
+  "stem": "tati",
+  "artist": "Jacques Tati",
+  "work": "Playtime (the glass apartments at night, two flats in one fixed frame)",
+  "year": "1967",
+  "image": "assets/works/tati.jpg",
+  "link": "https://www.youtube.com/watch?v=PSpmJtc4Tbs",
+  "license": "© Les Films de Mon Oncle / Specta Films C.E.P.E.C., small thumbnail for commentary",
+  "credit": "YouTube (Vieux Film En Français upload)"
+ },
+ {
+  "stem": "akerman",
+  "artist": "Chantal Akerman",
+  "work": "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles (veal cutlets scene, the empty kitchen held mid-shot)",
+  "year": "1975",
+  "image": "assets/works/akerman.jpg",
+  "link": "https://www.youtube.com/watch?v=Ih3nBxjkBH8",
+  "license": "© Paradise Films / Unité Trois, distributed by The Criterion Collection, small thumbnail for commentary",
+  "credit": "Criterion Collection (YouTube)"
+ },
+ {
+  "stem": "parajanov",
+  "artist": "Sergei Parajanov",
+  "work": "The Color of Pomegranates (Sayat Nova), Parajanov's cut, 2014 restoration",
+  "year": "1969",
+  "image": "assets/works/parajanov.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Color_of_Pomegranates",
+  "license": "© Armenfilm / Hayfilm (restoration: Cineteca di Bologna, The Film Foundation), small thumbnail for commentary",
+  "credit": "Frame from the 2014 restoration (Cineteca di Bologna, The Film Foundation); film page: Wikipedia"
  }
 ]
